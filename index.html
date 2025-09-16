@@ -9,7 +9,7 @@
       margin: 0;
       font-family: Arial, sans-serif;
       background-color: #ffffff;
-      color: #0a2d5c;
+      color: #00579F;
     }
 
     header {
@@ -20,15 +20,10 @@
       border-bottom: 1px solid #eee;
     }
 
-    header img {
-      height: 40px;
-      margin-right: 10px;
-    }
-
     nav a {
       margin: 0 1rem;
       text-decoration: none;
-      color: #0a2d5c;
+      color: #00579F;
       font-weight: bold;
     }
 
@@ -37,10 +32,12 @@
       align-items: center;
       justify-content: space-between;
       padding: 3rem;
+      flex-wrap: wrap;
     }
 
     .hero-text {
       max-width: 50%;
+      min-width: 300px;
     }
 
     .hero-text h1 {
@@ -51,11 +48,12 @@
     .hero-text p {
       font-size: 1.2rem;
       line-height: 1.5;
-      color: #444;
+      color: #333;
     }
 
     .hero img {
-      height: 150px;
+      width: 150px;
+      height: auto;
     }
 
     .cards {
@@ -63,6 +61,7 @@
       justify-content: center;
       gap: 2rem;
       margin: 3rem;
+      flex-wrap: wrap;
     }
 
     .card {
@@ -77,12 +76,13 @@
     }
 
     .card img {
-      height: 50px;
+      width: 60px;
+      height: auto;
       margin-bottom: 1rem;
     }
 
     .card h3 {
-      color: #0a2d5c;
+      color: #00579F;
       margin-bottom: 1rem;
     }
 
@@ -97,10 +97,11 @@
 </head>
 <body>
 
+  <!-- HEADER -->
   <header>
-    <div style="display:flex; align-items:center;">
-      <img src="logo.png" alt="Logo">
-      <span style="font-weight:bold;">INVESTMENT FUND OVERSIGHT RESEARCH</span>
+    <div style="display:flex; align-items:center; font-weight:bold;">
+      <img src="images/logo.png" alt="Logo" style="width:40px; height:auto; margin-right:10px;">
+      <span>INVESTMENT FUND OVERSIGHT RESEARCH</span>
     </div>
     <nav>
       <a href="#">HOME</a>
@@ -111,27 +112,30 @@
     </nav>
   </header>
 
+  <!-- HERO -->
   <section class="hero">
     <div class="hero-text">
       <h1>INVESTMENT FUND OVERSIGHT RESEARCH</h1>
       <p>Providing expertise in oversight and control of investment funds through teaching, research, and academic consulting</p>
     </div>
-    <img src="shield-icon.png" alt="Shield Icon">
+    <img src="images/hero.png" alt="Hero Icon">
   </section>
 
+  <!-- CARDS -->
   <section class="cards">
     <div class="card">
-      <img src="teaching-icon.png" alt="Teaching">
+      <img src="images/teaching.png" alt="Teaching Icon">
       <h3>TEACHING</h3>
       <p>Courses and seminars on investment fund oversight</p>
     </div>
     <div class="card">
-      <img src="research-icon.png" alt="Research">
+      <img src="images/research.png" alt="Research Icon">
       <h3>RESEARCH</h3>
       <p>Studies on anomalies in investment fund reporting</p>
     </div>
   </section>
 
+  <!-- FOOTER -->
   <footer>
     &copy; 2025 Investment Fund Oversight Research. All rights reserved.
   </footer>
